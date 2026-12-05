@@ -1,8 +1,22 @@
-# 5 December 2026 — World News in One Image
+# news-image-20261205
 
-Entry for the make.fun bounty
-**"Sum up 5 December's world news in one image"**
-($100, top 50 entries paid; deadline 7 December 2026, 00:00 UTC).
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/qq593895126/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/qq593895126/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+
+A program that writes a 1024×1024 summary image of the top world news of Friday, 5 December 2026 to `/output/entry.png`.
+
+## Run it
+
+```sh
+python3 main.py
+# writes /output/entry.png
+# or: OUTPUT_DIR=./output python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
 
 ## What it does
 
@@ -12,14 +26,6 @@ top world news of Friday, 5 December 2026. It is bundled in this
 repo at `assets/entry.png` and rendered by `render.py` (Python/Pillow,
 deterministic vector text — no AI image generation, so every word is
 spelled exactly as written).
-
-## Run
-
-```sh
-python3 main.py
-# writes /output/entry.png
-# or: OUTPUT_DIR=./output python3 main.py
-```
 
 ## Stories covered (all verified from reporting published 5 Dec 2026)
 
